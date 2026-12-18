@@ -6,11 +6,6 @@
 
 <a href="https://joanescamilla.com/writing.html"><img src="assets/writing.svg" alt="Latest writing from joanescamilla.com, updated daily" width="100%"></a>
 
-<table>
-<tr>
-<td width="50%"><a href="https://www.linkedin.com/in/jescamilla1/"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn"></a></td>
-<td width="50%"><a href="https://joanescamilla.com"><img src="assets/btn-site.svg" alt="Visit my website, joanescamilla.com"></a></td>
-</tr>
-</table>
+<p><a href="https://www.linkedin.com/in/jescamilla1/"><img src="assets/btn-linkedin.svg" alt="Connect on LinkedIn" width="49%"></a> <a href="https://joanescamilla.com"><img src="assets/btn-site.svg" alt="Visit my website, joanescamilla.com" width="49%"></a></p>
 
 <a href="https://commongrnd.ai"><img src="assets/common-ground.svg" alt="Coming soon: Common Ground AI. AI you own and control: your hardware, your data, your approval. Join the waitlist." width="100%"></a>
